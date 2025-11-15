@@ -1,0 +1,6 @@
+@RiadManagement.API_HostAddress = http://localhost:5103
+
+GET {{RiadManagement.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
